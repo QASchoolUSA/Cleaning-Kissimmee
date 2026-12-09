@@ -29,9 +29,9 @@ export function Hero() {
               {site.name}
             </p>
             <h1 className="animate-fade-up delay-1 font-display mt-3 text-[2.15rem] font-semibold leading-[1.08] tracking-tight sm:mt-4 sm:text-6xl lg:text-7xl">
-              <span className="sm:hidden">Spotless homes, simple booking</span>
+              <span className="sm:hidden">Cleaning in Kissimmee, FL</span>
               <span className="hidden sm:inline">
-                Clean that feels like Florida sunshine at home
+                Professional Cleaning in Kissimmee, FL
               </span>
             </h1>
             <p className="animate-fade-up delay-2 mt-3 max-w-md text-[0.95rem] leading-relaxed text-white/85 sm:mt-5 sm:max-w-xl sm:text-lg">

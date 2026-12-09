@@ -20,6 +20,7 @@ export async function generateMetadata({
       title: `${service.name} Price Calculator`,
       description: `Get an instant ${service.name.toLowerCase()} estimate and request a free confirmed quote from Cleaning Kissimmee.`,
       alternates: { canonical: `${site.url}/quote` },
+      robots: { index: false, follow: true },
     };
   }
 

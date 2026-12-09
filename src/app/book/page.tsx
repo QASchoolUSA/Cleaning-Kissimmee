@@ -20,6 +20,7 @@ export async function generateMetadata({
       title: `Book ${service.name}`,
       description: `Book ${service.name.toLowerCase()} online with Cleaning Kissimmee. Reserve a visit across ${site.serviceArea}.`,
       alternates: { canonical: `${site.url}/book` },
+      robots: { index: false, follow: true },
     };
   }
 

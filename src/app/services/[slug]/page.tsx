@@ -134,6 +134,12 @@ export default async function ServiceDetailPage({ params }: PageProps) {
       url: site.url,
       telephone: site.phone,
       email: site.email,
+      address: {
+        "@type": "PostalAddress",
+        addressLocality: "Kissimmee",
+        addressRegion: "FL",
+        addressCountry: "US",
+      },
       areaServed: site.serviceArea,
     },
     areaServed: site.address,
